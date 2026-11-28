@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:52:20+00:00",
+ "updated": "2026-11-28T20:55:19+00:00",
  "matches": [
   {
    "id": "1C27N97DuF4YYINd3zfyPcux4JBsMSYYp",
@@ -325,9 +325,9 @@
    "id": "1urlOOWxeSR-lP65XRNS3mpfNKo0OdBmV",
    "title": "Anguera vs Singuerlín S9",
    "group": "T26/27 S8",
-   "date": null,
+   "date": 1795874400000,
    "jornada": null,
-   "score": null,
+   "score": "2-6",
    "season": 27,
    "videos": [
     {
@@ -351,7 +351,9 @@
      "size": 0
     }
    ],
-   "sort": 17
+   "sort": 17,
+   "time": "15:00",
+   "friendly": true
   },
   {
    "id": "152cS3vZHw5Eo36KPQY2sMsJb5T3093Cg",
