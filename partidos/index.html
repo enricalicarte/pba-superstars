@@ -671,7 +671,7 @@ function drawHero(feat){
       if (Math.abs(dx) > 50 && heroFeat.length > 1) { clearInterval(heroTimer); heroIdx = (heroIdx + (dx < 0 ? 1 : -1) + heroFeat.length) % heroFeat.length; drawHero(heroFeat); } }, { passive: true }); }
   const m = feat[heroIdx], el = $('#hero'); if (!el || !m) return;
   el.innerHTML = '<div class="bg"><img alt="" src="' + thumb(m.videos[0].id, 1600) + '" onerror="this.remove()"></div><div class="in">' +
-    '<div class="tag"><i></i>' + esc([heroIdx === 0 ? 'ÚLTIMO PARTIDO' : 'PARTIDO ANTERIOR', m.jornada ? 'J' + m.jornada : '', m.date ? DIAS[new Date(m.date).getDay()] + ' ' + new Date(m.date).getDate() + ' ' + MONTHS[new Date(m.date).getMonth()] : ''].filter(Boolean).join(' · ')) + '</div>' +
+    '<div class="tag"><i></i>' + esc([heroIdx === 0 ? 'ÚLTIMO PARTIDO' : 'PARTIDO ANTERIOR', m.jornada ? 'J' + m.jornada : m.friendly ? 'AMISTOSO' : '', m.date ? DIAS[new Date(m.date).getDay()] + ' ' + new Date(m.date).getDate() + ' ' + MONTHS[new Date(m.date).getMonth()] : ''].filter(Boolean).join(' · ')) + '</div>' +
     duel(m, 84) + resChip(m) +
     '<button class="btn pri" id="heroPlay" style="height:56px;box-shadow:0 12px 30px #2f45d655"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>Abrir partido</button>' +
     (feat.length > 1 ? '<div class="dots">' + feat.map((_, i) => '<button aria-label="Partido ' + (i + 1) + '" class="' + (i === heroIdx ? 'on' : '') + '" data-h="' + i + '"></button>').join('') + '</div>' : '') + '</div>';
