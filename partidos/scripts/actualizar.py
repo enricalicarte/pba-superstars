@@ -125,6 +125,27 @@ def recorrer(folder_id, group, depth, out, root=False):
             recorrer(f['id'], child_group, depth + 1, out)
 
 
+def aplicar_extra(out):
+    """Completa con scripts/extra.json la fecha, hora y resultado de partidos sin acta (amistosos)."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'extra.json')
+    if not os.path.exists(path):
+        return
+    from zoneinfo import ZoneInfo
+    extra = json.load(open(path, encoding='utf-8'))
+    for m in out:
+        e = extra.get(m['id'])
+        if not isinstance(e, dict):
+            continue
+        if e.get('date'):
+            d = datetime.strptime(e['date'], '%Y-%m-%d %H:%M').replace(tzinfo=ZoneInfo('Europe/Madrid'))
+            m['date'] = int(d.timestamp() * 1000)
+            m['time'] = e['date'][11:]
+        if e.get('score') and not m.get('score'):
+            m['score'] = e['score']
+        if e.get('friendly'):
+            m['friendly'] = True
+
+
 def main():
     out = []
     recorrer(ROOT_FOLDER_ID, '', 0, out, root=True)
@@ -133,6 +154,7 @@ def main():
     for i, m in enumerate(out):
         m['sort'] = len(out) - i
         del m['orden']
+    aplicar_extra(out)
     data = {'updated': datetime.now(timezone.utc).isoformat(timespec='seconds'), 'matches': out}
     if not out:
         print('Aviso: no se ha encontrado ningún vídeo. ¿La carpeta es pública?', file=sys.stderr)

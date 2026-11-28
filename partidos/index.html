@@ -583,7 +583,14 @@ function fichaHTML(m){
     '</div></section>';
 }
 function mergeFCF(){
-  if (!FCF || !FCF.matches) return;
+  // Resultado puesto a mano (carpeta de Drive o amistosos): victoria / empate / derrota según el orden del título.
+  DATA.forEach(m => {
+    const sc = /^(\d+)-(\d+)$/.exec(m.score || ''), t = teams(m.title);
+    if (!sc || m.res || !t) return;
+    const a = +sc[1], b = +sc[2], f = isAng(t[0]) ? a : b, c = isAng(t[0]) ? b : a;
+    m.res = f > c ? 'V' : f < c ? 'D' : 'E';
+  });
+  if (!FCF || !FCF.matches) { DATA.sort((x, y) => (y.date || 0) - (x.date || 0)); return; }
   FCFJ = {}; FCF.matches.forEach(a => { FCFJ[a.jornada] = a; });
   DATA.forEach(m => {
     if (!m.jornada || m.group !== FCF.group) return;
