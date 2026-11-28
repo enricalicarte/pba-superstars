@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25T10:22:03+00:00",
+ "updated": "2026-11-28T13:30:27+00:00",
  "competition": "Prebenjamí S8 · Grup 3",
  "season": "2026-2027",
  "group": "T26/27 S8",
@@ -909,10 +909,104 @@
    "homeCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0001223440_ANGUERA.png",
    "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000879078_llefia_200.png",
    "angueraHome": true,
-   "status": "PENDENT",
-   "score": null,
-   "realScore": null,
-   "goals": []
+   "status": "FINALITZAT",
+   "score": [
+    11,
+    2
+   ],
+   "realScore": [
+    11,
+    2
+   ],
+   "goals": [
+    {
+     "min": 2,
+     "score": "0-1",
+     "ours": false
+    },
+    {
+     "min": 13,
+     "score": "0-2",
+     "ours": false
+    },
+    {
+     "min": 14,
+     "score": "1-2",
+     "ours": true,
+     "dorsal": "11",
+     "name": "Gerard"
+    },
+    {
+     "min": 15,
+     "score": "2-2",
+     "ours": true,
+     "dorsal": "8",
+     "name": "Marc"
+    },
+    {
+     "min": 18,
+     "score": "3-2",
+     "ours": true,
+     "dorsal": "8",
+     "name": "Marc"
+    },
+    {
+     "min": 21,
+     "score": "4-2",
+     "ours": true,
+     "dorsal": "8",
+     "name": "Marc"
+    },
+    {
+     "min": 27,
+     "score": "5-2",
+     "ours": true,
+     "dorsal": "6",
+     "name": "Alex"
+    },
+    {
+     "min": 29,
+     "score": "6-2",
+     "ours": true,
+     "dorsal": "11",
+     "name": "Gerard"
+    },
+    {
+     "min": 34,
+     "score": "7-2",
+     "ours": true,
+     "dorsal": "9",
+     "name": "Julen"
+    },
+    {
+     "min": 35,
+     "score": "8-2",
+     "ours": true,
+     "dorsal": "6",
+     "name": "Alex"
+    },
+    {
+     "min": 42,
+     "score": "9-2",
+     "ours": true,
+     "dorsal": "8",
+     "name": "Marc"
+    },
+    {
+     "min": 43,
+     "score": "10-2",
+     "ours": true,
+     "dorsal": "8",
+     "name": "Marc"
+    },
+    {
+     "min": 44,
+     "score": "11-2",
+     "ours": true,
+     "dorsal": "10",
+     "name": "Thiago"
+    }
+   ]
   },
   {
    "jornada": 10,
