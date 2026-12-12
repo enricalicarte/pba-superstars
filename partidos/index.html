@@ -439,7 +439,7 @@ const thumb = (id, w) => 'https://drive.google.com/thumbnail?id=' + encodeURICom
 const isNew = m => !!m.date && Date.now() - m.date < 8 * 864e5;
 const partName = n => { const b = String(n).replace(/\.[^.]+$/, ''); const q = b.match(/^\s*(?:(\d)\s*(?:r|n|t|º)?\s*quart|q\s*(\d)(?!\d))/i); return q ? 'Quart ' + (q[1] || q[2]) : b.replace(/_/g, ' '); };
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-const teams = t => { const p = String(t).split(/\s+(?:vs\.?|v|contra|-|–)\s+/i); return p.length === 2 ? p.map(x => x.trim()) : null; };
+const teams = t => { const p = String(t).split(/\s+(?:vs\.?|va|v|contra|-|–)\s+/i); return p.length === 2 ? p.map(x => x.trim()) : null; };
 const isAng = n => /anguera|^pba?\b/.test(norm(n));
 function toast(t){ const el = $('#toast'); el.textContent = t; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 1800); }
 
