@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:21:28+00:00",
+ "updated": "2026-12-12T13:57:17+00:00",
  "competition": "Prebenjamí S8 · Grup 3",
  "season": "2026-2027",
  "group": "T26/27 S8",
@@ -1018,10 +1018,73 @@
    "homeCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000484919_ESCOLA_DE_FUTBOL_PONT_MARINA_copia.png",
    "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0001223440_ANGUERA.png",
    "angueraHome": false,
-   "status": "PENDENT",
-   "score": null,
-   "realScore": null,
-   "goals": []
+   "status": "FINALITZAT",
+   "score": [
+    0,
+    8
+   ],
+   "realScore": [
+    0,
+    8
+   ],
+   "goals": [
+    {
+     "min": 5,
+     "score": "0-1",
+     "ours": true,
+     "dorsal": "6",
+     "name": "Alex"
+    },
+    {
+     "min": 12,
+     "score": "0-2",
+     "ours": true,
+     "dorsal": "4",
+     "name": "Nacho"
+    },
+    {
+     "min": 16,
+     "score": "0-3",
+     "ours": true,
+     "dorsal": "11",
+     "name": "Gerard"
+    },
+    {
+     "min": 24,
+     "score": "0-4",
+     "ours": true,
+     "dorsal": "6",
+     "name": "Alex"
+    },
+    {
+     "min": 25,
+     "score": "0-5",
+     "ours": true,
+     "dorsal": "6",
+     "name": "Alex"
+    },
+    {
+     "min": 26,
+     "score": "0-6",
+     "ours": true,
+     "dorsal": "11",
+     "name": "Gerard"
+    },
+    {
+     "min": 37,
+     "score": "0-7",
+     "ours": true,
+     "dorsal": "11",
+     "name": "Gerard"
+    },
+    {
+     "min": 40,
+     "score": "0-8",
+     "ours": true,
+     "dorsal": "10",
+     "name": "Thiago"
+    }
+   ]
   },
   {
    "jornada": 11,
