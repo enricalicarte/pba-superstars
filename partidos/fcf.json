@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:57:17+00:00",
+ "updated": "2026-12-19T16:14:49+00:00",
  "competition": "Prebenjamí S8 · Grup 3",
  "season": "2026-2027",
  "group": "T26/27 S8",
@@ -1096,10 +1096,53 @@
    "homeCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0001223467_ALZAMORA.png",
    "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0001223440_ANGUERA.png",
    "angueraHome": false,
-   "status": "PENDENT",
-   "score": null,
-   "realScore": null,
-   "goals": []
+   "status": "FINALITZAT",
+   "score": [
+    3,
+    3
+   ],
+   "realScore": [
+    3,
+    3
+   ],
+   "goals": [
+    {
+     "min": 7,
+     "score": "1-0",
+     "ours": false
+    },
+    {
+     "min": 9,
+     "score": "2-0",
+     "ours": false
+    },
+    {
+     "min": 11,
+     "score": "3-0",
+     "ours": false
+    },
+    {
+     "min": 14,
+     "score": "3-1",
+     "ours": true,
+     "dorsal": "6",
+     "name": "Alex"
+    },
+    {
+     "min": 27,
+     "score": "3-2",
+     "ours": true,
+     "dorsal": "11",
+     "name": "Gerard"
+    },
+    {
+     "min": 47,
+     "score": "3-3",
+     "ours": true,
+     "dorsal": "9",
+     "name": "Julen"
+    }
+   ]
   },
   {
    "jornada": 12,
